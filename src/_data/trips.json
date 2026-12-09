@@ -83,14 +83,14 @@
   {
     "id": "grouper",
     "name": "Grouper",
-    "price": "From $550",
+    "price": "From $650",
     "img": "gag-grouper-young-angler.jpg",
     "pos": "50% 45%",
     "alt": "Young angler holding a gag grouper on the boat",
     "card": "Strong fish that pull hard and eat well.",
     "lead": "Test yourself against grouper, strong fish that pull hard and taste great.",
     "targeting": "Grouper",
-    "options": "4 hours ($550 afternoon, $650 morning), 6 hours ($750 afternoon, $800 morning) or 8 hours ($1,000)",
+    "options": "4 hours ($650), 6 hours ($800) or 8 hours ($1,000)",
     "guests": "1 to 6 (up to 4 at the base price, then $75 per extra guest)",
     "bookByPhone": true
   },

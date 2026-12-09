@@ -24,7 +24,6 @@
     "photos": [
       { "src": "snook-smiling-angler.jpg", "alt": "Smiling angler holding a snook on the boat" },
       { "src": "snook-angler-on-deck.jpg", "alt": "Angler kneeling on the deck with a big snook" },
-      { "src": "gallery/g04.jpg", "alt": "Angler in a stars and stripes hat crouched on the boat with a snook" },
       { "src": "gallery/g06.jpg", "alt": "Smiling angler on the bow holding a snook" },
       { "src": "gallery/g11.jpg", "alt": "Angler holding a long snook upright" },
       { "src": "gallery/g24.jpg", "alt": "Angler lifting a snook from the water at the side of the boat" }
@@ -36,6 +35,7 @@
     "photos": [
       { "src": "tarpon-boatside-LOWRES.jpg", "alt": "Angler leaning over the side of the boat with a tarpon at the surface" },
       { "src": "gallery/g03.jpg", "alt": "Angler leaning over the side of the boat to release a tarpon" },
+      { "src": "gallery/g04.jpg", "alt": "Angler in a stars and stripes hat crouched on the boat with a tarpon" },
       { "src": "gallery/g22.jpg", "alt": "Tarpon held beside the boat in the evening light" },
       { "src": "gallery/g23.jpg", "alt": "Angler leaning over the side of the boat to release a fish" }
     ]
